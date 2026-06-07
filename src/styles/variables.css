@@ -1,0 +1,57 @@
+/* Variables CSS - Paleta de colores y tipografía del proyecto */
+:root {
+  /* Colores principales */
+  --color-bg-dark: #0B1120;
+  --color-bg-darker: #0F172A;
+  --color-bg-card: #1E293B;
+  --color-border: #334155;
+  --color-border-light: #1E293B;
+
+  /* Colores de texto */
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #CBD5E1;
+
+  /* Colores de marca */
+  --color-primary: #3B82F6;
+  --color-primary-hover: #2563EB;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-whatsapp: #25D366;
+
+  /* Gradientes */
+  --gradient-primary: linear-gradient(135deg, #3B82F6, #8B5CF6);
+  --gradient-hero: linear-gradient(135deg, #0B1120 0%, #1E293B 100%);
+
+  /* Espaciado */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+  --spacing-4xl: 5rem;
+
+  /* Bordes */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.8rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Sombras */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.4);
+
+  /* Transiciones */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  /* Layout */
+  --max-width: 1200px;
+  --max-width-nav: 1400px;
+  --header-height: 70px;
+}
