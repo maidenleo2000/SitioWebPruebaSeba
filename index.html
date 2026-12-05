@@ -1,584 +1,217 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>TechSoluciones | Webs, Apps y Marketing para comercios</title>
-    <link rel="stylesheet" href="css/stilos.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Diseñamos webs y tiendas online e integramos agentes de IA para responder consultas en tu sitio y por WhatsApp. Marketing digital para impulsar tu negocio.">
+    <meta name="theme-color" content="#0b1120">
+    <title>LS Nexo Digital | Diseño web, tiendas online y marketing</title>
+    <link rel="canonical" href="https://www.lsnexodigital.com.ar/">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://www.lsnexodigital.com.ar/#organization",
+        "name": "LS Nexo Digital",
+        "alternateName": "lsnexodigital",
+        "url": "https://www.lsnexodigital.com.ar/",
+        "logo": "https://www.lsnexodigital.com.ar/img/logo-nexo-transparent.png",
+        "description": "Diseño y desarrollo de sitios web, tiendas online, sistemas a medida, agentes de IA para atención en webs y WhatsApp, y marketing digital para negocios argentinos.",
+        "email": "info@lsnexodigital.com.ar",
+        "sameAs": [
+            "https://www.facebook.com/profile.php?id=61595687706414",
+            "https://www.instagram.com/lsnexodigital/"
+        ]
+    }
+    </script>
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/estilos_C.css">
+    <link rel="stylesheet" href="css/demos.css">
+    <script src="js/script_C.js" defer></script>
 </head>
-
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="header">
-        <nav class="navbar">
-            <div class="logo">
-                <h1>Tech<span>Soluciones</span></h1>
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li><a href="#quienes-somos" class="nav-link">Quiénes Somos</a></li>
-                <li><a href="#planes" class="nav-link">Planes y Precios</a></li>
+        <nav class="navbar container" aria-label="Navegación principal">
+            <a href="#inicio" class="logo-link" aria-label="LS Nexo Digital, inicio">
+                <img src="img/logo-nexo-transparent.png" alt="" class="logo-img" width="44" height="44">
+                <span class="logo-text"><span class="brand-name">LS NEXO</span><span class="brand-descriptor">DIGITAL</span></span>
+            </a>
+            <button class="hamburger" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+            <ul class="nav-menu" id="menu-principal">
                 <li><a href="#servicios" class="nav-link">Servicios</a></li>
-                <li><a href="#demo-carrito" class="nav-link">Demo Carrito</a></li>
-                <li><a href="#marketing-arg" class="nav-link">Marketing ARG</a></li>
-                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#demos" class="nav-link">Demos</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#marketing" class="nav-link">Marketing</a></li>
+                <li><a href="#agentes-ia" class="nav-link">Agentes IA</a></li>
+                <li><a href="#planes" class="nav-link">Planes</a></li>
+                <li><a href="#proceso" class="nav-link">Cómo trabajamos</a></li>
+                <li><a href="#contacto" class="nav-link nav-contact">Hablemos <span aria-hidden="true">↗</span></a></li>
             </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
         </nav>
     </header>
-
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <h1>Transformamos tus Ideas en Soluciones Digitales</h1>
-            <p>Desarrollo web, aplicaciones móviles y marketing digital para impulsar tu negocio en Argentina</p>
-            <a href="#planes" class="cta-button">Ver Planes y Precios</a>
-        </div>
-    </section>
-
-    <section id="quienes-somos" class="about">
-        <div class="container">
-            <h2 class="section-title">Quiénes Somos</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Nuestra Historia</h3>
-                    <p>Somos un equipo apasionado por la tecnología y la innovación. Desde 2018, ayudamos a empresas y emprendedores a transformar sus ideas en soluciones digitales efectivas.</p>
-                    <h3>Misión</h3>
-                    <p>Brindar soluciones tecnológicas de alta calidad que impulsen el crecimiento de nuestros clientes, combinando creatividad, innovación y las últimas tendencias del mercado digital.</p>
-                    <h3>Visión</h3>
-                    <p>Ser líderes en el desarrollo de soluciones digitales integrales, reconocidos por nuestra excelencia técnica y compromiso con el éxito de nuestros clientes.</p>
-                    <h3>Nuestro Equipo</h3>
-                    <p>Contamos con desarrolladores web, diseñadores UX/UI, especialistas en marketing digital y project managers certificados que trabajan en conjunto para ofrecer resultados excepcionales.</p>
+    <main id="contenido">
+        <section id="inicio" class="hero container" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Desarrollo + marketing digital</p>
+                <h1 id="hero-title">Tu negocio online,<br><span>listo para vender.</span></h1>
+                <p class="hero-description">En LS Nexo Digital diseñamos sitios web, tiendas online y sistemas a medida para negocios argentinos. Conectamos tecnología y marketing para que tu negocio se vea mejor, trabaje mejor y llegue a más personas.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="button primary">Consultar mi proyecto <span aria-hidden="true">↗</span></a>
+                    <a href="#planes" class="button secondary">Comparar planes</a>
                 </div>
-                <div class="about-stats">
-                    <div class="stat-item">
-                        <h4>5+</h4>
-                        <p>Años de Experiencia</p>
-                    </div>
-                    <div class="stat-item">
-                        <h4>200+</h4>
-                        <p>Proyectos Completados</p>
-                    </div>
-                    <div class="stat-item">
-                        <h4>50+</h4>
-                        <p>Clientes Satisfechos</p>
-                    </div>
-                    <div class="stat-item">
-                        <h4>15</h4>
-                        <p>Profesionales</p>
-                    </div>
+                <ul class="hero-benefits" aria-label="Beneficios"><li>Adaptado a celulares</li><li>Desarrollo a medida</li><li>Soporte y acompañamiento</li></ul>
+            </div>
+            <div class="hero-preview" role="img" aria-label="Ejemplo ilustrativo de una tienda online con catálogo de productos y opciones de compra">
+                <div class="preview-top"><div class="browser-dots"><b></b><b></b><b></b></div><span>Vista ilustrativa · tu tienda online</span></div>
+                <div class="store-nav"><strong>tu<span>tienda.</span></strong><span>Catálogo &nbsp; / &nbsp; Contacto</span><span class="bag-icon" aria-hidden="true">▢</span></div>
+                <div class="store-banner"><span>Una nueva forma de comprar</span><h2>Lo que te gusta.<br>A un clic de distancia.</h2><span class="mock-button">Explorá la colección →</span><div class="banner-orbit" aria-hidden="true"></div></div>
+                <div class="preview-products"><div class="mock-product"><div class="product-art art-bag"><div></div></div><span>Diseño para todos los días</span><strong>Tu catálogo, siempre disponible</strong></div><div class="mock-product"><div class="product-art art-bottle"><div></div></div><span>Todo en un solo lugar</span><strong>Productos, stock y pedidos</strong></div></div>
+                <div class="preview-bottom"><span class="status-dot" aria-hidden="true"></span> Una experiencia simple, desde cualquier dispositivo</div>
+            </div>
+        </section>
+        <div class="capabilities"><div class="container"><span>Pensado para comercios argentinos</span><span>Tiendas online</span><span>Apps y sistemas</span><span>Marketing digital</span></div></div>
+        <section id="servicios" class="section container" aria-labelledby="services-title">
+            <div class="section-heading"><div><p class="eyebrow">Qué podemos hacer por vos</p><h2 id="services-title">Una solución para<br>cada etapa de tu negocio.</h2></div><p>Desde tu primera presencia online hasta una plataforma a medida. Elegimos las herramientas según lo que necesitás.</p></div>
+            <div class="service-grid">
+                <article class="service-card"><span class="card-icon" aria-hidden="true">01 /</span><h3>Webs y tiendas online</h3><p>Diseño, desarrollo y una experiencia de compra clara. Un espacio propio que representa tu marca y facilita cada pedido.</p><ul class="feature-list"><li>Integración de agentes de IA para responder consultas</li><li>Productos, stock y carrito de compras</li><li>Integración de pagos y envíos</li></ul><a href="#planes" class="text-link">Explorar planes <span aria-hidden="true">↗</span></a></article>
+                <article class="service-card"><span class="card-icon" aria-hidden="true">02 /</span><h3>Apps y sistemas</h3><p>Software pensado para tus procesos. Organizá información, conectá herramientas y reducí tareas manuales.</p><ul class="feature-list"><li>Aplicaciones web y móviles</li><li>Automatización de tareas</li><li>Conexión con tus herramientas</li></ul><a href="#contacto" class="text-link" data-service="app">Consultar una solución <span aria-hidden="true">↗</span></a><a href="demos/deposito.html" class="text-link">Ver demo de depósito <span aria-hidden="true">↗</span></a></article>
+                <article class="service-card"><span class="card-icon" aria-hidden="true">03 /</span><h3>Marketing digital</h3><p>Una estrategia que conecta tu marca con las personas adecuadas, desde el primer anuncio hasta la consulta.</p><ul class="feature-list"><li>Campañas en Google y redes sociales</li><li>Contenido y gestión de redes</li><li>Posicionamiento y análisis de resultados</li></ul><a href="#marketing" class="text-link">Conocer el enfoque <span aria-hidden="true">↗</span></a></article>
+            </div>
+            <aside class="pwa-callout"><div><span class="eyebrow">Tu tienda, más cerca</span><h3>También puede vivir en la pantalla de inicio.</h3><p>Una aplicación web permite que tus clientes accedan desde un enlace y, en dispositivos compatibles, la agreguen a su celular sin pasar por una tienda de apps.</p></div><a href="#contacto" class="button secondary" data-service="pwa">Quiero saber más <span aria-hidden="true">↗</span></a></aside>
+        </section>
+        <section id="demos" class="section container" aria-labelledby="demos-title">
+            <div class="section-heading"><div><p class="eyebrow">Del concepto a la experiencia</p><h2 id="demos-title">Soluciones que<br>podés probar.</h2></div><p>Explorá ejemplos interactivos de lo que podemos desarrollar para tu negocio: sistemas a medida y una tienda online con agente de IA.</p></div>
+            <article class="demo-feature">
+                <div><span class="demo-badge">Demo interactiva</span><h3>Tu depósito,<br>mejor organizado.</h3><p>Conocé StockFlow: un prototipo de gestión de depósito para explorar cómo organizar mercadería, controlar existencias y seguir cada pedido hasta su despacho.</p><div class="demo-tags"><span>Inventario</span><span>Pedidos</span><span>Logística</span></div><a class="button primary" href="demos/deposito.html">Conocer la demo <span aria-hidden="true">↗</span></a></div>
+                <figure class="demo-window"><figcaption>StockFlow · Gestión de depósito</figcaption><img src="img/stockflow-preview.svg" alt="Vista ilustrativa del panel de StockFlow con indicadores, pedidos y ubicaciones" width="960" height="650" loading="lazy"><p>Vista ilustrativa · Explorá el sistema en la demo.</p></figure>
+            </article>
+            <article class="demo-feature demo-feature-muebles">
+                <div><span class="demo-badge">Demo interactiva</span><h3>Del showroom al taller,<br>todo conectado.</h3><p>Conocé Atelier Nogal: un prototipo para mueblerías que permite personalizar muebles, preparar presupuestos y seguir cada venta hasta su fabricación y entrega.</p><div class="demo-tags"><span>Muebles a medida</span><span>Presupuestos</span><span>Producción</span></div><a class="button primary" href="demos/muebles.html">Conocer la demo <span aria-hidden="true">↗</span></a></div>
+                <figure class="demo-window"><figcaption>Atelier Nogal · Gestión de muebles a medida</figcaption><img src="img/muebles-preview.svg" alt="Vista ilustrativa de un configurador de muebles con materiales y etapas de producción" width="960" height="650" loading="lazy"><p>Vista ilustrativa · Explorá el sistema en la demo.</p></figure>
+            </article>
+            <article class="demo-feature demo-feature-tienda">
+                <div><span class="demo-badge">Tienda de prueba · Agente de IA</span><h3>Tu tienda online,<br>con ayuda para elegir.</h3><p>Explorá una tienda de ejemplo para almacenes y fiambrerías. Un catálogo con opciones de compra y un agente integrado que responde sobre los productos cargados.</p><div class="demo-tags"><span>Tienda online</span><span>Catálogo de productos</span><span>Agente de IA</span></div><a class="button primary" href="demos/tienda.html">Conocer la demo <span aria-hidden="true">↗</span></a></div>
+                <figure class="demo-window"><figcaption>Fiambrería SuLugar · Tienda online de ejemplo</figcaption><img class="demo-store-image" src="img/tienda-preview.png" alt="Captura de la tienda de prueba con catálogo de fiambres, quesos y panificados" width="1366" height="2643" loading="lazy"><p>Captura de la tienda · Catálogo y agente integrado.</p></figure>
+            </article>
+            <article class="demo-feature demo-feature-botanica">
+                <div><span class="demo-badge">Lili Botánica · Tienda de demostración</span><h3>Tu belleza al natural,<br>también online.</h3><p>Conocé una tienda de cosméticos con cremas, fragancias, maquillaje y cuidado capilar. Explorá el catálogo, buscá productos y descubrí sus detalles.</p><div class="demo-tags"><span>Cosmética</span><span>Buscador y categorías</span><span>Catálogo online</span></div><a class="button primary" href="demos/lili-botanica.html">Conocer la demo <span aria-hidden="true">↗</span></a></div>
+                <figure class="demo-window"><figcaption>Lili Botánica · Tienda de cosméticos</figcaption><img src="img/lili-botanica-preview.png" alt="Captura real de la página de inicio de Lili Botánica" width="1184" height="594" loading="lazy"><p>Captura real · Explorá los productos en la demo.</p></figure>
+            </article>
+        </section>
+        <section id="proyectos" class="section container" aria-labelledby="projects-title">
+            <div class="section-heading"><div><p class="eyebrow">Proyectos en funcionamiento</p><h2 id="projects-title">Ideas que ya son aplicaciones.</h2></div><p>Conocé proyectos funcionales y las herramientas que desarrollamos para necesidades concretas.</p></div>
+            <article class="demo-hero">
+                <div><span class="demo-badge">Proyecto · Aplicación funcional</span><h3>Glucosa</h3><p class="hero-description">Una aplicación de seguimiento personal para registrar niveles de glucosa, consultar el historial y visualizar la evolución de las mediciones.</p><div class="demo-tags"><span>Registro diario</span><span>Historial</span><span>Gráficos de evolución</span></div><div class="demo-actions"><a class="button primary" href="Glucosa/">Conocer el proyecto <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://medidorglucosa.netlify.app/" target="_blank" rel="noopener noreferrer">Abrir aplicación ↗</a></div></div>
+                <figure class="demo-window"><figcaption>Glucosa · Panel de inicio</figcaption><a href="Glucosa/" aria-label="Conocer el proyecto Glucosa"><img src="Glucosa/assets/inicio.png" alt="Panel de Glucosa con última medición y registros recientes" width="1327" height="707" loading="lazy"></a><p>Captura de la aplicación funcional.</p></figure>
+            </article>
+            <article class="demo-hero">
+                <div><span class="demo-badge">Proyecto · Aplicación funcional</span><h3>Mapa de Tiendas Locales</h3><p class="hero-description">Encontrá comercios cercanos, guardá tus favoritos y hacé consultas a los negocios de tu zona. Un mapa con buscador, filtros y un asistente de IA para explorar tu barrio.</p><div class="demo-tags"><span>Comercios cercanos</span><span>Favoritos y consultas</span><span>Asistente de IA</span></div><div class="demo-actions"><a class="button primary" href="Mapas/">Conocer el proyecto <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://mapalocales.vercel.app/" target="_blank" rel="noopener noreferrer">Abrir aplicación ↗</a></div></div>
+                <figure class="demo-window"><figcaption>Mapa de Tiendas Locales · Comercios de tu zona</figcaption><a href="Mapas/" aria-label="Conocer el proyecto Mapa de Tiendas Locales"><img src="Mapas/assets/mapa.png" alt="Mapa de comercios cercanos con buscador, filtros y asistente de IA" width="1346" height="704" loading="lazy"></a><p>Captura de la aplicación funcional.</p></figure>
+            </article>
+        </section>
+        <section id="marketing" class="section section-tinted" aria-labelledby="marketing-title">
+            <div class="container">
+                <div class="section-heading"><div><p class="eyebrow">Tecnología que conecta. Marketing que impulsa.</p><h2 id="marketing-title">Una buena web es el comienzo.<br><span class="accent-text">Hagamos que la encuentren.</span></h2></div><p>Diseño, contenido y campañas con una misma dirección: comunicar mejor lo que ofrecés y facilitar el próximo paso de tus clientes.</p></div>
+                <div class="marketing-grid">
+                    <article class="marketing-step"><span class="marketing-symbol" aria-hidden="true">↗</span><h3>Atraer a las personas adecuadas</h3><p>Campañas en Google y redes, contenido para tu marca y posicionamiento según tu público y tu zona.</p><span class="pill">Visibilidad y alcance</span></article>
+                    <article class="marketing-step"><span class="marketing-symbol" aria-hidden="true">◎</span><h3>Convertir interés en consultas</h3><p>Páginas claras, mensajes relevantes y recorridos simples para comprar, pedir información o hablar con vos.</p><span class="pill">Experiencia y conversión</span></article>
+                    <article class="marketing-step"><span class="marketing-symbol" aria-hidden="true">≋</span><h3>Medir para seguir mejorando</h3><p>Definimos qué medir según tu objetivo y revisamos los resultados para ajustar contenido, campañas y experiencia.</p><span class="pill">Análisis y optimización</span></article>
+                </div>
+                <div class="marketing-footer"><p>Tu sitio y tus campañas, pensados como parte de la misma estrategia.</p><a href="#contacto" class="button secondary" data-service="marketing">Hablemos de marketing <span aria-hidden="true">↗</span></a></div>
+            </div>
+        </section>
+        <section id="agentes-ia" class="section container" aria-labelledby="ai-title">
+            <div class="section-heading">
+                <div><p class="eyebrow">Inteligencia artificial para tu negocio</p><h2 id="ai-title">Tus clientes preguntan.<br><span class="accent-text">Tu agente de IA responde.</span></h2></div>
+                <p>Integramos agentes de inteligencia artificial en tu sitio web y en WhatsApp para responder consultas de tus clientes con información de tu negocio y facilitar el primer contacto.</p>
+            </div>
+            <div class="ai-grid">
+                <article class="service-card">
+                    <span class="ai-channel"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 8h18M8 21h8m-4-4v4"/></svg> En tu sitio web</span>
+                    <h3>Convertí visitas en conversaciones.</h3>
+                    <p>Sumá un agente de IA a tu web o tienda online para que los visitantes puedan hacer preguntas y recibir orientación mientras exploran lo que ofrecés.</p>
+                    <ul class="feature-list"><li>Respuestas sobre productos, servicios y preguntas frecuentes</li><li>Orientación sobre compras, envíos y medios de pago</li><li>Recopilación de consultas para continuar la atención</li></ul>
+                    <a href="#contacto" class="text-link" data-service="ia-web">Quiero un agente para mi web <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="service-card">
+                    <span class="ai-channel"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-13.4 7.9L3 21l1.6-4.6A9 9 0 1 1 21 11.5Z"/><path d="M8 7.5c0 4 2.5 6.5 6.5 7l1.5-2-2.5-1-1 1a7 7 0 0 1-3-3l1-1-1-2.5Z"/></svg> En WhatsApp</span>
+                    <h3>Respondé donde tus clientes te escriben.</h3>
+                    <p>Implementamos un agente de IA que responde por WhatsApp, atiende consultas habituales y reúne la información que necesitás para seguir la conversación.</p>
+                    <ul class="feature-list"><li>Atención de consultas sobre tu negocio por WhatsApp</li><li>Preguntas iniciales para conocer qué necesita cada cliente</li><li>Derivación a tu equipo cuando la consulta lo requiere</li></ul>
+                    <a href="#contacto" class="text-link" data-service="ia-whatsapp">Quiero un agente para WhatsApp <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+            <div class="ai-setup"><h3>Preparado con la información de tu negocio.</h3><p>Definimos con vos qué puede responder el agente, el tono de las conversaciones y cuándo debe intervenir una persona. Podés contratarlo para tu web, para WhatsApp o para ambos canales, según lo que necesites.</p></div>
+        </section>
+        <section id="planes" class="section section-tinted" aria-labelledby="plans-title"><div class="container">
+            <div class="section-heading"><div><p class="eyebrow">Opciones para empezar</p><h2 id="plans-title">Elegí cómo querés crecer.</h2></div><p>Cotizamos según el alcance de tu proyecto. Te explicamos qué incluye cada opción antes de empezar.</p></div>
+            <div class="plans-grid">
+                <article class="plan-card featured"><span class="plan-badge">Para vender online</span><h3>Plan E-commerce</h3><p>Tu comercio abierto en internet.</p><div class="plan-price">A medida <span>Suscripción mensual</span></div><ul class="feature-list"><li>Tienda online con carrito de compras</li><li>Gestión de productos y stock</li><li>Mercado Pago y transferencias</li><li>Integración con Mercado Envíos</li><li>Panel de administración</li></ul><a href="#contacto" class="button primary" data-plan="Plan E-commerce">Consultar este plan <span aria-hidden="true">↗</span></a></article>
+                <article class="plan-card"><span class="plan-badge subdued">Para ventas por volumen</span><h3>Plan Mayorista</h3><p>Más herramientas para operaciones más grandes.</p><div class="plan-price">A medida <span>Pago único · Consultá financiación</span></div><ul class="feature-list"><li>Todo lo incluido en E-commerce</li><li>Precios minoristas y mayoristas</li><li>Pedidos por volumen</li><li>Facturación automática</li><li>Reportes avanzados</li></ul><a href="#contacto" class="button secondary" data-plan="Plan Mayorista">Consultar este plan <span aria-hidden="true">↗</span></a></article>
+            </div>
+            <div class="custom-plan"><div><h3>¿Necesitás algo diferente?</h3><p>También desarrollamos apps y sistemas a medida, con compra única o alquiler mensual según el proyecto.</p></div><a href="#contacto" class="text-link" data-service="app">Contanos tu idea <span aria-hidden="true">↗</span></a></div>
+        </div></section>
+        <section id="proceso" class="section container" aria-labelledby="process-title">
+            <div class="section-heading"><div><p class="eyebrow">Cómo trabajamos</p><h2 id="process-title">De la idea a tu próxima etapa.</h2></div><p>Un proceso claro, con espacio para tus preguntas y decisiones en cada paso.</p></div>
+            <ol class="process-grid"><li><span>01</span><h3>Nos contás tu idea</h3><p>Conversamos sobre tu negocio, tus objetivos y lo que necesitás resolver.</p></li><li><span>02</span><h3>Definimos la propuesta</h3><p>Acordamos funcionalidades, diseño, tiempos y presupuesto.</p></li><li><span>03</span><h3>Construimos juntos</h3><p>Desarrollamos la solución y revisamos los avances con vos.</p></li><li><span>04</span><h3>La ponemos en marcha</h3><p>Te acompañamos en la puesta en marcha y en el uso de tus nuevas herramientas.</p></li></ol>
+            <div class="faq-block">
+                <div><p class="eyebrow">Antes de empezar</p><h3>Algunas preguntas,<br>respuestas claras.</h3></div>
+                <div class="faq-list">
+                    <details><summary>¿Puedo contratar desarrollo o marketing por separado?</summary><p>Sí. Podemos trabajar en tu sitio, tienda o sistema, en una estrategia de marketing, o en ambos. La propuesta se adapta a lo que tu negocio necesita.</p></details>
+                    <details><summary>¿Qué necesitamos para cotizar tu proyecto?</summary><p>Una descripción de tu negocio, el objetivo y las funciones que necesitás. Si tenés referencias de diseño o una fecha en mente, también nos ayudan a definir el alcance.</p></details>
+                    <details><summary>¿Cuánto tarda y qué incluye el mantenimiento?</summary><p>Los tiempos dependen del alcance. En la propuesta definimos las etapas, las entregas y las condiciones de hosting, soporte y mantenimiento para que tengas claro qué estás contratando.</p></details>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="planes" class="planes">
-        <div class="container">
-            <h2 class="section-title">📊 Planes para tu negocio</h2>
-
-            <h3 style="text-align:center; margin-bottom:2rem;">🌐 Planes de página web para comerciantes</h3>
-            <div class="planes-grid">
-                <div class="plan-card">
-                    <h3>Plan Básico</h3>
-                    <div class="precio">$45.000 <small>+ IVA</small></div>
-                    <p>Pago único o financiado</p>
-                    <ul>
-                        <li>✅ Sitio web responsive (hasta 5 páginas)</li>
-                        <li>✅ Formulario de contacto</li>
-                        <li>✅ Galería de productos/servicios</li>
-                        <li>✅ Integración con WhatsApp</li>
-                        <li>✅ 1 año de hosting + dominio .com.ar</li>
-                    </ul>
-                    <button class="btn-plan" onclick="alert('Solicitá este plan por WhatsApp')">Lo quiero</button>
-                </div>
-                <div class="plan-card">
-                    <h3>Plan E-commerce</h3>
-                    <div class="precio">$120.000 <small>+ IVA</small></div>
-                    <p>Pago único o en 3 cuotas</p>
-                    <ul>
-                        <li>✅ Tienda online completa</li>
-                        <li>✅ Gestión de stock y productos</li>
-                        <li>✅ Carrito de compras</li>
-                        <li>✅ Mercado Pago / Transferencias</li>
-                        <li>✅ Integración con Mercado Envíos</li>
-                        <li>✅ Panel de administración</li>
-                    </ul>
-                    <button class="btn-plan" onclick="alert('Solicitá este plan por WhatsApp')">Lo quiero</button>
-                </div>
-                <div class="plan-card">
-                    <h3>Plan Mayorista</h3>
-                    <div class="precio">$210.000 <small>+ IVA</small></div>
-                    <p>Pago único o consultar financiación</p>
-                    <ul>
-                        <li>✅ Todo lo del plan E-commerce</li>
-                        <li>✅ Precios por niveles (minorista/mayorista)</li>
-                        <li>✅ Sistema de pedidos por volumen</li>
-                        <li>✅ Facturación automática</li>
-                        <li>✅ Módulo de reportes avanzados</li>
-                    </ul>
-                    <button class="btn-plan" onclick="alert('Solicitá este plan por WhatsApp')">Lo quiero</button>
-                </div>
-            </div>
-
-            <div class="apps-pricing">
-                <h3>📱 Aplicaciones web y móviles</h3>
-                <p>Elegí la opción que mejor se adapte a tu negocio</p>
-                <div class="app-options">
-                    <div class="app-option">
-                        <h4>Compra única</h4>
-                        <div class="app-price">Desde $350.000</div>
-                        <p>Aplicación a medida, código fuente propio, sin cuotas mensuales obligatorias (solo hosting y soporte opcional).</p>
-                        <button class="btn-plan" style="margin-top:1rem;" onclick="alert('Consultar por desarrollo a medida')">Consultar</button>
-                    </div>
-                    <div class="app-option">
-                        <h4>Alquiler mensual</h4>
-                        <div class="app-price">Desde $25.000/mes</div>
-                        <p>Ideal para empezar sin gran inversión inicial. Incluye mantenimiento, actualizaciones y soporte técnico.</p>
-                        <button class="btn-plan" style="margin-top:1rem;" onclick="alert('Consultar por plan de alquiler')">Consultar</button>
-                    </div>
-                </div>
-                <p class="aviso">*Los precios son referenciales para Argentina. Cada proyecto se cotiza según requerimientos específicos.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="servicios" class="services">
-        <div class="container">
-            <h2 class="section-title">Nuestros Servicios</h2>
-            <div class="service-category">
-                <h3><i class="fas fa-code"></i> Desarrollo Web</h3>
-                <div class="service-grid">
-                    <div class="service-card">
-                        <i class="fas fa-laptop-code"></i>
-                        <h4>Sitios Web Corporativos</h4>
-                        <p>Diseño profesional, responsive y optimizado para SEO.</p>
-                        <ul>
-                            <li>Diseño responsive</li>
-                            <li>Optimización SEO</li>
-                            <li>Panel de administración</li>
-                            <li>Integración con redes sociales</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-shopping-cart"></i>
-                        <h4>E-commerce con Stock y Mercado Envíos</h4>
-                        <p>Tienda online completa con gestión de inventario, carrito de compras y envíos integrados.</p>
-                        <ul>
-                            <li>Carrito de compras</li>
-                            <li>Mercado Pago / Transferencias</li>
-                            <li>Control de stock</li>
-                            <li>Mercado Envíos listo</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-cogs"></i>
-                        <h4>Aplicaciones Web a medida</h4>
-                        <p>Sistemas personalizados para mayoristas, minoristas y emprendedores.</p>
-                        <ul>
-                            <li>Gestión de pedidos</li>
-                            <li>API REST</li>
-                            <li>Panel de control</li>
-                            <li>Escalabilidad</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="service-category">
-                <h3><i class="fas fa-mobile-alt"></i> Desarrollo de Aplicaciones</h3>
-                <div class="service-grid">
-                    <div class="service-card">
-                        <i class="fab fa-android"></i>
-                        <h4>Apps Android</h4>
-                        <p>Aplicaciones nativas con Kotlin/Java. Publicación en Google Play.</p>
-                        <ul>
-                            <li>Material Design</li>
-                            <li>Notificaciones push</li>
-                            <li>Rendimiento optimizado</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-globe"></i>
-                        <h4>Apps Híbridas</h4>
-                        <p>React Native / Flutter – una app para Android y iOS con un solo código.</p>
-                        <ul>
-                            <li>Menor costo</li>
-                            <li>Actualizaciones OTA</li>
-                            <li>Código único</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="service-category">
-                <h3><i class="fas fa-chart-line"></i> Marketing Digital</h3>
-                <div class="service-grid">
-                    <div class="service-card">
-                        <i class="fas fa-search"></i>
-                        <h4>SEO</h4>
-                        <p>Posicioná tu sitio en Google y atraé clientes.</p>
-                        <ul>
-                            <li>Keywords</li>
-                            <li>SEO On/Off Page</li>
-                            <li>Informes mensuales</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-ad"></i>
-                        <h4>Google Ads</h4>
-                        <p>Campañas de búsqueda, display y remarketing.</p>
-                        <ul>
-                            <li>Control de presupuesto</li>
-                            <li>Segmentación local</li>
-                            <li>Optimización continua</li>
-                        </ul>
-                    </div>
-                    <div class="service-card">
-                        <i class="fas fa-hashtag"></i>
-                        <h4>Redes Sociales</h4>
-                        <p>Community manager + pauta en Meta Ads.</p>
-                        <ul>
-                            <li>Contenido semanal</li>
-                            <li>Facebook/Instagram Ads</li>
-                            <li>Analítica</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="demo-carrito" class="demo-carrito">
-        <div class="container">
-            <div class="demo-box">
-                <h3>🛒 Demo interactiva: Carrito + Stock + Mercado Envíos</h3>
-                <p>Simulador real de cómo funcionará tu tienda online. Probá agregar productos, controlamos el stock y calculamos el envío.</p>
-                <div id="productos-demo">
-                    <div class="producto-item" data-id="1" data-nombre="Remera Argentina" data-precio="3500" data-stock="5">
-                        <span>👕 Remera Argentina - $3500 (stock: <span class="stock-display">5</span>)</span>
-                        <button class="btn-agregar">Agregar</button>
-                    </div>
-                    <div class="producto-item" data-id="2" data-nombre="Mate Personalizado" data-precio="2800" data-stock="3">
-                        <span>🧉 Mate Personalizado - $2800 (stock: <span class="stock-display">3</span>)</span>
-                        <button class="btn-agregar">Agregar</button>
-                    </div>
-                    <div class="producto-item" data-id="3" data-nombre="Alfajores x6" data-precio="1200" data-stock="10">
-                        <span>🍪 Alfajores x6 - $1200 (stock: <span class="stock-display">10</span>)</span>
-                        <button class="btn-agregar">Agregar</button>
-                    </div>
-                </div>
-                <hr>
-                <h4>📍 Tu carrito</h4>
-                <ul id="lista-carrito"></ul>
-                <div id="total-carrito">Total: $0</div>
-                <div style="margin-top:1rem;">
-                    <label>📦 Calcular envío (Mercado Envíos simulado): </label>
-                    <select id="tipo-envio">
-                        <option value="0">Retiro local (gratis)</option>
-                        <option value="800">CABA y GBA - $800</option>
-                        <option value="1500">Interior - $1500</option>
-                    </select>
-                </div>
-                <div id="total-con-envio">Total con envío: $0</div>
-                <button id="vaciar-carrito">Vaciar carrito</button>
-                <p style="font-size:0.8rem; margin-top:1rem;">✅ Demo frontend – En la versión final se conecta con API de Mercado Envíos y base de datos.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="marketing-arg" class="marketing-arg">
-        <div class="container">
-            <h2 class="section-title">📢 Marketing Digital para tu negocio en Argentina</h2>
-            <div class="marketing-grid">
-                <div class="marketing-card">
-                    <i class="fas fa-chart-simple"></i>
-                    <h4>¿Tenés tu tienda online pero nadie la visita?</h4>
-                    <p>Te ayudamos a atraer tráfico cualificado con campañas de Google Ads y Facebook Ads orientadas a resultados.</p>
-                    <ul>
-                        <li>Segmentación por zona (CABA, GBA, interior)</li>
-                        <li>Anuncios para feriados y fechas especiales argentinas</li>
-                        <li>Remarketing para carritos abandonados</li>
-                    </ul>
-                </div>
-                <div class="marketing-card">
-                    <i class="fas fa-store"></i>
-                    <h4>Vendé en Mercado Libre / tu propia web</h4>
-                    <p>Unificamos tu estrategia multicanal. Potenciamos tus publicaciones y mejoramos la conversión.</p>
-                    <ul>
-                        <li>Optimización de fichas técnicas</li>
-                        <li>Gestión de reseñas y reputación</li>
-                        <li>Integración con stock centralizado</li>
-                    </ul>
-                </div>
-                <div class="marketing-card">
-                    <i class="fas fa-whatsapp"></i>
-                    <h4>Marketing de WhatsApp y redes</h4>
-                    <p>Aprovechá el canal que más usan los argentinos: WhatsApp Business + Catálogo.</p>
-                    <ul>
-                        <li>Automatización de respuestas</li>
-                        <li>Campañas de difusión segmentadas</li>
-                        <li>Contenido para Instagram y TikTok</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="paquetes">
-                <h3>Planes mensuales de marketing (arrancando desde $45.000/mes)</h3>
-                <div class="plan-simple">
-                    <h4>Plan Emprendedor</h4>
-                    <p>Gestión de redes + anuncios básicos en Facebook/Instagram.</p>
-                    <span class="precio">$45.000</span>
-                </div>
-                <div class="plan-simple">
-                    <h4>Plan Negocio Local</h4>
-                    <p>Google Ads + SEO local + 3 publicaciones semanales.</p>
-                    <span class="precio">$85.000</span>
-                </div>
-                <div class="plan-simple">
-                    <h4>Plan Ecommerce Pro</h4>
-                    <p>Remarketing, campañas multicanal y consultoría mensual.</p>
-                    <span class="precio">$150.000</span>
-                </div>
-                <p class="aviso">*Precios orientativos, consultar por proyectos personalizados.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="referencias" class="references">
-        <div class="container">
-            <h2 class="section-title">Referencias</h2>
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%233B82F6'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='30' font-family='Arial'%3EMR%3C/text%3E%3C/svg%3E"
-                            alt="María Rodríguez">
-                        <div>
-                            <h4>María Rodríguez</h4>
-                            <p>CEO - TechStart</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text">"Excelente trabajo en el desarrollo de nuestra plataforma web. El equipo entendió perfectamente nuestras necesidades."</p>
-                    <div class="stars">★★★★★</div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%2310B981'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='30' font-family='Arial'%3ECM%3C/text%3E%3C/svg%3E"
-                            alt="Carlos Mendoza">
-                        <div>
-                            <h4>Carlos Mendoza</h4>
-                            <p>Director - DigitalPro</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text">"La campaña de marketing digital duplicó nuestras ventas online en 3 meses. Muy profesionales."</p>
-                    <div class="stars">★★★★★</div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-header">
-                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Crect width='80' height='80' fill='%23F59E0B'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='30' font-family='Arial'%3EAG%3C/text%3E%3C/svg%3E"
-                            alt="Andrea García">
-                        <div>
-                            <h4>Andrea García</h4>
-                            <p>Gerente - Innovatech</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text">"La app móvil que desarrollaron fue un éxito. Los usuarios aman la interfaz."</p>
-                    <div class="stars">★★★★★</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contacto" class="contact">
-        <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Contáctanos</h3>
-                    <p>Estamos listos para ayudarte con tu proyecto. Te responderemos en menos de 24 horas.</p>
-                    <div class="contact-details">
-                        <div class="contact-item"><i class="fas fa-map-marker-alt"></i>
-                            <p>Av. Tecnológica 123, Buenos Aires, Argentina</p>
-                        </div>
-                        <div class="contact-item"><i class="fas fa-phone"></i>
-                            <p>+54 11 2345-6789</p>
-                        </div>
-                        <div class="contact-item"><i class="fas fa-envelope"></i>
-                            <p>info@techsoluciones.com</p>
-                        </div>
-                    </div>
-                </div>
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group"><input type="text" id="nombre" placeholder="Nombre completo" required></div>
-                    <div class="form-group"><input type="email" id="email" placeholder="Correo electrónico" required></div>
-                    <div class="form-group"><input type="tel" id="telefono" placeholder="Teléfono"></div>
-                    <div class="form-group">
-                        <select id="servicio">
-                            <option value="">Selecciona un servicio</option>
-                            <option value="web">Desarrollo Web</option>
-                            <option value="app">Aplicaciones</option>
-                            <option value="marketing">Marketing Digital</option>
-                        </select>
-                    </div>
-                    <div class="form-group"><textarea id="mensaje" placeholder="Contanos tu proyecto..." rows="5" required></textarea></div>
-                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
+        </section>
+        <section id="contacto" class="section section-tinted" aria-labelledby="contact-title"><div class="container contact-grid">
+            <div class="contact-copy"><p class="eyebrow">Hablemos de tu proyecto</p><h2 id="contact-title">El próximo paso<br>empieza con una idea.</h2><p>Contanos qué tenés en mente. Te ayudamos a encontrar la opción que mejor se adapte a tu negocio.</p><div class="contact-note"><strong>Una consulta, sin compromiso.</strong><p>Completá el formulario para preparar tu mensaje. Se abrirá WhatsApp y podrás revisarlo antes de enviarlo.</p></div></div>
+            <form id="contactForm" class="contact-form">
+                <div class="form-row"><div class="field"><label for="nombre">Tu nombre <span>(obligatorio)</span></label><input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="¿Cómo te llamás?" maxlength="100" required></div><div class="field"><label for="email">Email <span>(obligatorio)</span></label><input type="email" id="email" name="email" autocomplete="email" placeholder="vos@tunegocio.com" maxlength="200" required></div></div>
+                <div class="field"><label for="telefono">Teléfono <span>(opcional)</span></label><input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="Código de área y número" maxlength="40"></div>
+                <div class="field"><label for="servicio">¿Qué necesitás?</label><select id="servicio" name="servicio"><option value="">Quiero orientación</option><option value="web">Un sitio web</option><option value="ecommerce">Una tienda online</option><option value="mayorista">Una tienda mayorista</option><option value="app">Una app o sistema a medida</option><option value="pwa">Una app desde el navegador</option><option value="marketing">Marketing digital</option><option value="ia-web">Un agente de IA para mi web</option><option value="ia-whatsapp">Un agente de IA para WhatsApp</option><option value="ia-ambos">Agentes de IA para web y WhatsApp</option></select></div>
+                <div class="field"><label for="mensaje">Contanos tu idea <span>(obligatorio)</span></label><textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Qué hace tu negocio y qué te gustaría mejorar?" maxlength="2500" required></textarea></div>
+                <button type="submit" class="button primary">Preparar consulta por WhatsApp <span aria-hidden="true">↗</span></button>
+                <p class="form-help">Tus datos se incluyen en el mensaje; el envío se realiza desde WhatsApp.</p>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                <noscript><p>Para preparar el mensaje, activá JavaScript o escribinos a <a href="mailto:info@lsnexodigital.com.ar">info@lsnexodigital.com.ar</a>.</p></noscript>
+            </form>
+        </div></section>
+    </main>
+    <nav class="section-nav" aria-label="Ir a una sección">
+        <a href="#inicio" class="section-dot" aria-label="Inicio" aria-current="location"><span class="dot-label">Inicio</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#servicios" class="section-dot" aria-label="Servicios"><span class="dot-label">Servicios</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#demos" class="section-dot" aria-label="Demos"><span class="dot-label">Demos</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#proyectos" class="section-dot" aria-label="Proyectos"><span class="dot-label">Proyectos</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#marketing" class="section-dot" aria-label="Marketing"><span class="dot-label">Marketing</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#agentes-ia" class="section-dot" aria-label="Agentes de IA"><span class="dot-label">Agentes de IA</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#planes" class="section-dot" aria-label="Planes"><span class="dot-label">Planes</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#proceso" class="section-dot" aria-label="Cómo trabajamos"><span class="dot-label">Cómo trabajamos</span><span class="dot-mark" aria-hidden="true"></span></a>
+        <a href="#contacto" class="section-dot" aria-label="Contacto"><span class="dot-label">Contacto</span><span class="dot-mark" aria-hidden="true"></span></a>
+    </nav>
+    <a href="#inicio" class="back-to-top" aria-label="Volver arriba"><span aria-hidden="true">↑</span><span class="top-label">Volver arriba</span></a>
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h4>TechSoluciones</h4>
-                    <p>Transformamos ideas en soluciones digitales exitosas.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Enlaces Rápidos</h4>
-                    <ul>
-                        <li><a href="#inicio">Inicio</a></li>
-                        <li><a href="#planes">Planes</a></li>
-                        <li><a href="#servicios">Servicios</a></li>
-                        <li><a href="#contacto">Contacto</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Síguenos</h4>
-                    <div class="social-links"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-linkedin"></i></a></div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 TechSoluciones. Todos los derechos reservados.</p>
+        <div class="container footer-content">
+            <div><a href="#inicio" class="logo-link" aria-label="LS Nexo Digital, inicio"><img src="img/logo-nexo-transparent.png" alt="" class="logo-img" width="44" height="44" loading="lazy"><span class="logo-text"><span class="brand-name">LS NEXO</span><span class="brand-descriptor">DIGITAL</span></span></a><p>Ideas que conectan. Soluciones que acompañan.</p></div>
+            <div class="footer-connect">
+                <a href="#contacto" class="text-link">Empecemos tu proyecto ↗</a>
+                <nav class="social-links" aria-label="Redes sociales">
+                    <a class="social-link" href="https://www.facebook.com/profile.php?id=61595687706414" target="_blank" rel="noopener noreferrer" aria-label="LS Nexo Digital en Facebook (se abre en una pestaña nueva)">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.095 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.236 2.686.236v2.972H15.83c-1.49 0-1.955.931-1.955 1.887v2.262h3.328l-.532 3.49h-2.796V24C19.612 23.095 24 18.1 24 12.073Z"/></svg>
+                        <span>Facebook</span>
+                    </a>
+                    <a class="social-link" href="https://www.instagram.com/lsnexodigital/" target="_blank" rel="noopener noreferrer" aria-label="LS Nexo Digital en Instagram (se abre en una pestaña nueva)">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                        <span>Instagram</span>
+                    </a>
+                </nav>
             </div>
         </div>
+        <div class="container footer-bottom"><span>© 2026 LS Nexo Digital</span><span>Desarrollo web · Apps · Marketing</span></div>
     </footer>
-
-    <a href="https://wa.me/541123456789" class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
-
-    <script>
-        // Menú hamburguesa
-        const hamburger = document.querySelector('.hamburger');
-        const navMenu = document.querySelector('.nav-menu');
-        hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            navMenu.classList.toggle('active');
-        });
-        document.querySelectorAll('.nav-link').forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-            });
-        });
-
-        // Formulario de contacto
-        const form = document.getElementById('contactForm');
-        form.addEventListener('submit', (e) => {
-            e.preventDefault();
-            alert('Gracias por contactarnos. Te responderemos a la brevedad.');
-            form.reset();
-        });
-
-        // Demo carrito
-        function initCarritoDemo() {
-            let carrito = [];
-
-            function actualizarUI() {
-                const lista = document.getElementById('lista-carrito');
-                const totalSpan = document.getElementById('total-carrito');
-                let total = 0;
-                lista.innerHTML = '';
-                carrito.forEach((item, idx) => {
-                    total += item.precio * item.cantidad;
-                    const li = document.createElement('li');
-                    li.innerHTML = `${item.nombre} x${item.cantidad} - $${item.precio * item.cantidad} 
-                        <button class="eliminar-item" data-idx="${idx}" style="background:#f97316; border:none; color:white; border-radius:1rem; padding:2px 8px;">X</button>`;
-                    lista.appendChild(li);
-                });
-                totalSpan.innerText = `Total: $${total}`;
-                recalcularConEnvio(total);
-
-                document.querySelectorAll('.eliminar-item').forEach(btn => {
-                    btn.addEventListener('click', (e) => {
-                        const idx = btn.getAttribute('data-idx');
-                        const itemRemovido = carrito[parseInt(idx)];
-                        const productoDiv = document.querySelector(`.producto-item[data-id="${itemRemovido.id}"]`);
-                        if (productoDiv) {
-                            let stockSpan = productoDiv.querySelector('.stock-display');
-                            stockSpan.innerText = parseInt(stockSpan.innerText) + itemRemovido.cantidad;
-                            const btnAgregar = productoDiv.querySelector('.btn-agregar');
-                            if (btnAgregar) btnAgregar.disabled = false;
-                        }
-                        carrito.splice(parseInt(idx), 1);
-                        actualizarUI();
-                    });
-                });
-            }
-
-            function recalcularConEnvio(subtotal) {
-                const envioSelect = document.getElementById('tipo-envio');
-                if (envioSelect) {
-                    let costo = parseInt(envioSelect.value);
-                    document.getElementById('total-con-envio').innerText = `Total con envío: $${subtotal + costo}`;
-                }
-            }
-
-            window.agregarAlCarrito = function(boton) {
-                const productoDiv = boton.closest('.producto-item');
-                const id = productoDiv.getAttribute('data-id');
-                const nombre = productoDiv.getAttribute('data-nombre');
-                const precio = parseInt(productoDiv.getAttribute('data-precio'));
-                const stockSpan = productoDiv.querySelector('.stock-display');
-                let stockActual = parseInt(stockSpan.innerText);
-                if (stockActual <= 0) {
-                    alert('Sin stock');
-                    return;
-                }
-                const existente = carrito.find(item => item.id === id);
-                if (existente) {
-                    existente.cantidad++;
-                } else {
-                    carrito.push({
-                        id,
-                        nombre,
-                        precio,
-                        cantidad: 1
-                    });
-                }
-                stockSpan.innerText = stockActual - 1;
-                if (stockSpan.innerText == 0) boton.disabled = true;
-                actualizarUI();
-            };
-
-            document.querySelectorAll('.btn-agregar').forEach(btn => {
-                btn.removeEventListener('click', () => {});
-                btn.addEventListener('click', () => window.agregarAlCarrito(btn));
-            });
-
-            document.getElementById('vaciar-carrito').addEventListener('click', () => {
-                carrito.forEach(item => {
-                    const productoDiv = document.querySelector(`.producto-item[data-id="${item.id}"]`);
-                    if (productoDiv) {
-                        let stockSpan = productoDiv.querySelector('.stock-display');
-                        stockSpan.innerText = parseInt(stockSpan.innerText) + item.cantidad;
-                        const btn = productoDiv.querySelector('.btn-agregar');
-                        if (btn) btn.disabled = false;
-                    }
-                });
-                carrito = [];
-                actualizarUI();
-            });
-
-            const envioSelect = document.getElementById('tipo-envio');
-            if (envioSelect) envioSelect.addEventListener('change', () => {
-                let total = carrito.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
-                recalcularConEnvio(total);
-            });
-            actualizarUI();
-        }
-
-        window.addEventListener('DOMContentLoaded', initCarritoDemo);
-    </script>
+    <a href="https://api.whatsapp.com/send?phone=5491133275667" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Abrir una conversación en WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5ZM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4A10 10 0 1 1 12 22Zm5.5-7.5c-.3-.1-1.8-.9-2.1-1-.3-.1-.5-.1-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.7 1.2 2.9c.1.2 2 3 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/></svg></a>
 </body>
-
 </html>
